@@ -24,9 +24,9 @@ Commit both files. If you already have an `AGENTS.md`, append the guardrails sec
 | Trigger | Job | Behavior |
 | --- | --- | --- |
 | Pull request to `main` | `scan-pr` | Compares the PR against the base branch and fails if the PR adds a new known vulnerability |
-| Push to `main`, weekly schedule | `scan-full` | Scans all dependencies and uploads results to Security > Code scanning |
+| Push to `main`, weekly schedule | `scan-full` | Scans all dependencies and reports results in the workflow run |
 
-The workflow uses Google's official reusable workflows pinned to `v2.8.0`, with read-only `contents` permission plus the `security-events: write` permission needed for SARIF upload. If SARIF upload to code scanning fails on a private repository (GitHub requires Code Security there for some uploads), set `upload-sarif: false`; the scan results still appear in the workflow run and as an artifact.
+The workflow uses Google's official reusable workflows pinned to `v2.8.0`, with read-only `contents` permission plus the `security-events: write` permission needed for SARIF upload. By default `upload-sarif` is `false`, so the scan results appear in the workflow run and as an artifact; public repos, or private repos with Code Security, can set it to `true` to report results to the Security tab.
 
 ## Why instructions alone aren't enough
 

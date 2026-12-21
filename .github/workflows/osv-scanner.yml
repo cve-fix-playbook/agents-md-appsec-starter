@@ -22,9 +22,11 @@ jobs:
       contents: read
       security-events: write
     uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable-pr.yml@v2.8.0
+    with:
+      upload-sarif: false  # Public repos, or private repos with Code Security, can set this to true to report results to the Security tab.
 
   # Full scan of every dependency on push and on the weekly schedule.
-  # Reports to Security > Code scanning; remove "continue-on-error" to make it blocking.
+  # Reports in the workflow run by default; remove "continue-on-error" to make it blocking.
   scan-full:
     if: github.event_name != 'pull_request'
     permissions:
@@ -33,6 +35,7 @@ jobs:
       security-events: write
     uses: google/osv-scanner-action/.github/workflows/osv-scanner-reusable.yml@v2.8.0
     with:
+      upload-sarif: false  # Public repos, or private repos with Code Security, can set this to true to report results to the Security tab.
       scan-args: |-
         --recursive
         ./
