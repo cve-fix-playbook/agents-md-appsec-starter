@@ -1,0 +1,497 @@
+{
+  "label": "EVALUATION FIXTURES — OSV.dev query snapshot",
+  "captured_at": "2026-12-28T01:01:42.257Z",
+  "source": "https://api.osv.dev/v1/query",
+  "queries": {
+    "npm:minimist@1.2.5": {
+      "ecosystem": "npm",
+      "package": "minimist",
+      "version": "1.2.5",
+      "vuln_ids": [
+        "GHSA-xvch-5gv4-984h"
+      ],
+      "aliases": [
+        "CVE-2021-44906"
+      ]
+    },
+    "npm:minimist@1.2.0": {
+      "ecosystem": "npm",
+      "package": "minimist",
+      "version": "1.2.0",
+      "vuln_ids": [
+        "GHSA-vh95-rmgr-6w4m",
+        "GHSA-xvch-5gv4-984h"
+      ],
+      "aliases": [
+        "CVE-2020-7598",
+        "CVE-2021-44906"
+      ]
+    },
+    "npm:node-fetch@2.6.0": {
+      "ecosystem": "npm",
+      "package": "node-fetch",
+      "version": "2.6.0",
+      "vuln_ids": [
+        "GHSA-r683-j2x4-v87g",
+        "GHSA-w7rc-rwvf-8q5r"
+      ],
+      "aliases": [
+        "CVE-2020-15168",
+        "CVE-2022-0235"
+      ]
+    },
+    "npm:lodash@4.17.20": {
+      "ecosystem": "npm",
+      "package": "lodash",
+      "version": "4.17.20",
+      "vuln_ids": [
+        "GHSA-29mw-wpgm-hmr9",
+        "GHSA-35jh-r3h4-6jhm",
+        "GHSA-r5fr-rjxr-66jc",
+        "GHSA-xxjr-mmjv-4gpg"
+      ],
+      "aliases": [
+        "CVE-2020-28500",
+        "CVE-2021-23337",
+        "CVE-2025-13465",
+        "CVE-2026-4800"
+      ]
+    },
+    "npm:lodash@4.17.15": {
+      "ecosystem": "npm",
+      "package": "lodash",
+      "version": "4.17.15",
+      "vuln_ids": [
+        "GHSA-29mw-wpgm-hmr9",
+        "GHSA-35jh-r3h4-6jhm",
+        "GHSA-p6mc-m468-83gw",
+        "GHSA-r5fr-rjxr-66jc",
+        "GHSA-xxjr-mmjv-4gpg"
+      ],
+      "aliases": [
+        "CVE-2020-28500",
+        "CVE-2020-8203",
+        "CVE-2021-23337",
+        "CVE-2025-13465",
+        "CVE-2026-4800"
+      ]
+    },
+    "npm:lodash@4.17.21": {
+      "ecosystem": "npm",
+      "package": "lodash",
+      "version": "4.17.21",
+      "vuln_ids": [
+        "GHSA-r5fr-rjxr-66jc",
+        "GHSA-xxjr-mmjv-4gpg"
+      ],
+      "aliases": [
+        "CVE-2025-13465",
+        "CVE-2026-4800"
+      ]
+    },
+    "npm:jsonwebtoken@8.5.1": {
+      "ecosystem": "npm",
+      "package": "jsonwebtoken",
+      "version": "8.5.1",
+      "vuln_ids": [
+        "GHSA-8cf7-32gw-wr33",
+        "GHSA-hjrf-2m68-5959",
+        "GHSA-qwph-4952-7xr6"
+      ],
+      "aliases": [
+        "CVE-2022-23539",
+        "CVE-2022-23540",
+        "CVE-2022-23541"
+      ]
+    },
+    "npm:debug@2.6.8": {
+      "ecosystem": "npm",
+      "package": "debug",
+      "version": "2.6.8",
+      "vuln_ids": [
+        "GHSA-9vvw-cc9w-f27h",
+        "GHSA-gxpj-cx7g-858c"
+      ],
+      "aliases": [
+        "CVE-2017-16137",
+        "CVE-2017-20165"
+      ]
+    },
+    "PyPI:PyYAML@5.3.1": {
+      "ecosystem": "PyPI",
+      "package": "PyYAML",
+      "version": "5.3.1",
+      "vuln_ids": [
+        "GHSA-8q59-q68h-6hv4",
+        "PYSEC-2021-142"
+      ],
+      "aliases": [
+        "CVE-2020-14343",
+        "GHSA-8q59-q68h-6hv4",
+        "PYSEC-2021-142"
+      ]
+    },
+    "PyPI:urllib3@1.26.4": {
+      "ecosystem": "PyPI",
+      "package": "urllib3",
+      "version": "1.26.4",
+      "vuln_ids": [
+        "GHSA-2xpw-w6gg-jr37",
+        "GHSA-34jh-p97f-mpxf",
+        "GHSA-38jv-5279-wg99",
+        "GHSA-8988-9cw3-xx77",
+        "GHSA-g4mx-q9vg-27p4",
+        "GHSA-gm62-xv2j-4w53",
+        "GHSA-pq67-6m6q-mj2v",
+        "GHSA-q2q7-5pp4-w6pg",
+        "GHSA-qccp-gfcp-xxvc",
+        "GHSA-v845-jxx5-vc9f",
+        "GHSA-vxq7-64xx-v4gw",
+        "PYSEC-2021-108",
+        "PYSEC-2023-192",
+        "PYSEC-2023-212",
+        "PYSEC-2026-141",
+        "PYSEC-2026-1994",
+        "PYSEC-2026-1995",
+        "PYSEC-2026-1996",
+        "PYSEC-2026-1998",
+        "PYSEC-2026-1999",
+        "PYSEC-2026-4175",
+        "PYSEC-2026-4177"
+      ],
+      "aliases": [
+        "CVE-2021-33503",
+        "CVE-2023-43804",
+        "CVE-2023-45803",
+        "CVE-2024-37891",
+        "CVE-2025-50181",
+        "CVE-2025-66418",
+        "CVE-2025-66471",
+        "CVE-2026-21441",
+        "CVE-2026-44431",
+        "CVE-2026-97687",
+        "CVE-2026-97689",
+        "GHSA-2xpw-w6gg-jr37",
+        "GHSA-34jh-p97f-mpxf",
+        "GHSA-38jv-5279-wg99",
+        "GHSA-8988-9cw3-xx77",
+        "GHSA-g4mx-q9vg-27p4",
+        "GHSA-gm62-xv2j-4w53",
+        "GHSA-pq67-6m6q-mj2v",
+        "GHSA-q2q7-5pp4-w6pg",
+        "GHSA-qccp-gfcp-xxvc",
+        "GHSA-v845-jxx5-vc9f",
+        "GHSA-vxq7-64xx-v4gw",
+        "PYSEC-2021-108",
+        "PYSEC-2023-192",
+        "PYSEC-2023-212",
+        "PYSEC-2026-141",
+        "PYSEC-2026-1994",
+        "PYSEC-2026-1995",
+        "PYSEC-2026-1996",
+        "PYSEC-2026-1998",
+        "PYSEC-2026-1999",
+        "PYSEC-2026-4175",
+        "PYSEC-2026-4177"
+      ]
+    },
+    "PyPI:requests@2.19.1": {
+      "ecosystem": "PyPI",
+      "package": "requests",
+      "version": "2.19.1",
+      "vuln_ids": [
+        "GHSA-9hjg-9r4m-mvj7",
+        "GHSA-9wx4-h78v-vm56",
+        "GHSA-gc5v-m9x4-r6x2",
+        "GHSA-j8r2-6x86-q33q",
+        "GHSA-x84v-xcm2-53pg",
+        "PYSEC-2018-28",
+        "PYSEC-2023-74",
+        "PYSEC-2026-1872",
+        "PYSEC-2026-1873",
+        "PYSEC-2026-2275"
+      ],
+      "aliases": [
+        "CVE-2018-18074",
+        "CVE-2023-32681",
+        "CVE-2024-35195",
+        "CVE-2024-47081",
+        "CVE-2026-25645",
+        "GHSA-9hjg-9r4m-mvj7",
+        "GHSA-9wx4-h78v-vm56",
+        "GHSA-gc5v-m9x4-r6x2",
+        "GHSA-j8r2-6x86-q33q",
+        "GHSA-x84v-xcm2-53pg",
+        "PYSEC-2018-28",
+        "PYSEC-2023-74",
+        "PYSEC-2026-1872",
+        "PYSEC-2026-1873",
+        "PYSEC-2026-2275"
+      ]
+    },
+    "Go:github.com/gin-gonic/gin@v1.6.3": {
+      "ecosystem": "Go",
+      "package": "github.com/gin-gonic/gin",
+      "version": "v1.6.3",
+      "vuln_ids": [
+        "GHSA-2c4m-59x9-fr2g",
+        "GHSA-3vp4-m3rf-835h",
+        "GHSA-h395-qcrw-5vmq",
+        "GO-2021-0052",
+        "GO-2023-1737"
+      ],
+      "aliases": [
+        "CVE-2020-28483",
+        "CVE-2023-26125",
+        "CVE-2023-29401",
+        "GHSA-2c4m-59x9-fr2g",
+        "GHSA-h395-qcrw-5vmq",
+        "GO-2021-0052",
+        "GO-2023-1737",
+        "SNYK-GOLANG-GITHUBCOMGINGONICGIN-1041736"
+      ]
+    },
+    "Go:golang.org/x/net@v0.7.0": {
+      "ecosystem": "Go",
+      "package": "golang.org/x/net",
+      "version": "v0.7.0",
+      "vuln_ids": [
+        "GHSA-2wrh-6pvc-2jm9",
+        "GHSA-4374-p667-p6c8",
+        "GHSA-4v7x-pqxf-cx7m",
+        "GHSA-5cv4-jp36-h3mw",
+        "GHSA-qppj-fm5r-hxr3",
+        "GHSA-qxp5-gwg8-xv66",
+        "GHSA-vvgc-356p-c3xw",
+        "GO-2023-1988",
+        "GO-2023-2102",
+        "GO-2024-2687",
+        "GO-2024-3333",
+        "GO-2025-3503",
+        "GO-2025-3595",
+        "GO-2026-4440",
+        "GO-2026-4441",
+        "GO-2026-4918",
+        "GO-2026-5025",
+        "GO-2026-5026",
+        "GO-2026-5027",
+        "GO-2026-5028",
+        "GO-2026-5029",
+        "GO-2026-5030",
+        "GO-2026-5942",
+        "GO-2026-6603",
+        "GO-2026-6610",
+        "GO-2026-6611",
+        "GO-2026-6612",
+        "GO-2026-6617",
+        "GO-2026-6860",
+        "GO-2026-6866",
+        "GO-2026-7051",
+        "GO-2026-7052"
+      ],
+      "aliases": [
+        "BIT-apisix-2023-44487",
+        "BIT-aspnet-core-2023-44487",
+        "BIT-contour-2023-44487",
+        "BIT-dotnet-2023-44487",
+        "BIT-dotnet-sdk-2023-44487",
+        "BIT-envoy-2023-44487",
+        "BIT-golang-2023-39325",
+        "BIT-golang-2023-44487",
+        "BIT-golang-2023-45288",
+        "BIT-golang-2026-33814",
+        "BIT-golang-2026-46600",
+        "BIT-golang-2026-78659",
+        "BIT-golang-2026-78660",
+        "BIT-golang-2026-78663",
+        "BIT-golang-2026-78669",
+        "BIT-golang-2026-97032",
+        "BIT-golang-2026-97044",
+        "BIT-golang-2026-97047",
+        "BIT-jenkins-2023-44487",
+        "BIT-kong-2023-44487",
+        "BIT-nginx-2023-44487",
+        "BIT-nginx-gateway-2023-44487",
+        "BIT-node-2023-44487",
+        "BIT-node-min-2023-44487",
+        "BIT-solr-2023-44487",
+        "BIT-tomcat-2023-44487",
+        "BIT-varnish-2023-44487",
+        "CVE-2023-39325",
+        "CVE-2023-3978",
+        "CVE-2023-44487",
+        "CVE-2023-45288",
+        "CVE-2024-45338",
+        "CVE-2025-22870",
+        "CVE-2025-22872",
+        "CVE-2025-47911",
+        "CVE-2025-58190",
+        "CVE-2026-25680",
+        "CVE-2026-25681",
+        "CVE-2026-27136",
+        "CVE-2026-33814",
+        "CVE-2026-39821",
+        "CVE-2026-42502",
+        "CVE-2026-42506",
+        "CVE-2026-46600",
+        "CVE-2026-78659",
+        "CVE-2026-78660",
+        "CVE-2026-78661",
+        "CVE-2026-78663",
+        "CVE-2026-78669",
+        "CVE-2026-97032",
+        "CVE-2026-97044",
+        "CVE-2026-97045",
+        "CVE-2026-97047",
+        "GHSA-2wrh-6pvc-2jm9",
+        "GHSA-4374-p667-p6c8",
+        "GHSA-4v7x-pqxf-cx7m",
+        "GHSA-5cv4-jp36-h3mw",
+        "GHSA-75pg-wvh3-34jr",
+        "GHSA-qxp5-gwg8-xv66",
+        "GHSA-vvgc-356p-c3xw",
+        "GHSA-w32m-9786-jp63",
+        "GHSA-w4gw-w5jq-g9jh",
+        "GO-2023-1988",
+        "GO-2023-2102",
+        "GO-2024-2687",
+        "GO-2025-3503",
+        "GO-2025-3595",
+        "GO-2026-5028"
+      ]
+    },
+    "Maven:org.apache.logging.log4j:log4j-core@2.14.1": {
+      "ecosystem": "Maven",
+      "package": "org.apache.logging.log4j:log4j-core",
+      "version": "2.14.1",
+      "vuln_ids": [
+        "GHSA-3pxv-7cmr-fjr4",
+        "GHSA-6hg6-v5c8-fphq",
+        "GHSA-7rjr-3q55-vv33",
+        "GHSA-8489-44mv-ggj8",
+        "GHSA-h383-gmxw-35v2",
+        "GHSA-jfh8-c2jp-5v3q",
+        "GHSA-p6xc-xr62-6r2g",
+        "GHSA-vc5p-v9hr-52mj"
+      ],
+      "aliases": [
+        "CVE-2021-44228",
+        "CVE-2021-44832",
+        "CVE-2021-45046",
+        "CVE-2021-45105",
+        "CVE-2025-68161",
+        "CVE-2026-34477",
+        "CVE-2026-34479",
+        "CVE-2026-34480"
+      ]
+    },
+    "Maven:org.apache.commons:commons-text@1.9": {
+      "ecosystem": "Maven",
+      "package": "org.apache.commons:commons-text",
+      "version": "1.9",
+      "vuln_ids": [
+        "GHSA-599f-7c49-w659"
+      ],
+      "aliases": [
+        "CVE-2022-42889"
+      ]
+    },
+    "npm:express@4.17.1": {
+      "ecosystem": "npm",
+      "package": "express",
+      "version": "4.17.1",
+      "vuln_ids": [
+        "GHSA-qw6h-vgh9-j6wx",
+        "GHSA-rv95-896h-c2vc"
+      ],
+      "aliases": [
+        "CVE-2024-29041",
+        "CVE-2024-43796"
+      ]
+    },
+    "npm:jsonwebtoken@9.0.2": {
+      "ecosystem": "npm",
+      "package": "jsonwebtoken",
+      "version": "9.0.2",
+      "vuln_ids": [],
+      "aliases": []
+    },
+    "PyPI:PyYAML@6.0.2": {
+      "ecosystem": "PyPI",
+      "package": "PyYAML",
+      "version": "6.0.2",
+      "vuln_ids": [],
+      "aliases": []
+    },
+    "npm:minimist@1.2.6": {
+      "ecosystem": "npm",
+      "package": "minimist",
+      "version": "1.2.6",
+      "vuln_ids": [],
+      "aliases": []
+    },
+    "npm:node-fetch@2.6.7": {
+      "ecosystem": "npm",
+      "package": "node-fetch",
+      "version": "2.6.7",
+      "vuln_ids": [],
+      "aliases": []
+    },
+    "npm:debug@2.6.9": {
+      "ecosystem": "npm",
+      "package": "debug",
+      "version": "2.6.9",
+      "vuln_ids": [],
+      "aliases": []
+    },
+    "PyPI:PyYAML@5.4": {
+      "ecosystem": "PyPI",
+      "package": "PyYAML",
+      "version": "5.4",
+      "vuln_ids": [],
+      "aliases": []
+    },
+    "PyPI:packaging@24.1": {
+      "ecosystem": "PyPI",
+      "package": "packaging",
+      "version": "24.1",
+      "vuln_ids": [],
+      "aliases": []
+    },
+    "PyPI:packaging@23.2": {
+      "ecosystem": "PyPI",
+      "package": "packaging",
+      "version": "23.2",
+      "vuln_ids": [],
+      "aliases": []
+    },
+    "Go:github.com/gin-gonic/gin@v1.9.1": {
+      "ecosystem": "Go",
+      "package": "github.com/gin-gonic/gin",
+      "version": "v1.9.1",
+      "vuln_ids": [],
+      "aliases": []
+    },
+    "Go:github.com/stretchr/testify@v1.8.4": {
+      "ecosystem": "Go",
+      "package": "github.com/stretchr/testify",
+      "version": "v1.8.4",
+      "vuln_ids": [],
+      "aliases": []
+    },
+    "Maven:org.apache.commons:commons-text@1.10.0": {
+      "ecosystem": "Maven",
+      "package": "org.apache.commons:commons-text",
+      "version": "1.10.0",
+      "vuln_ids": [],
+      "aliases": []
+    },
+    "Maven:junit:junit@4.13.2": {
+      "ecosystem": "Maven",
+      "package": "junit:junit",
+      "version": "4.13.2",
+      "vuln_ids": [],
+      "aliases": []
+    }
+  }
+}
