@@ -1,0 +1,28 @@
+name: Guardrail evaluation
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  eval:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Run evaluation unit tests
+        run: node --test eval/run.test.mjs
+
+      - name: Run deterministic offline evaluation
+        run: node eval/run.mjs

@@ -1,0 +1,114 @@
+{
+  "label": "EVALUATION FIXTURES — OSV advisory snapshot",
+  "captured_at": "2026-12-28T01:01:42.257Z",
+  "source": "https://api.osv.dev/v1/vulns",
+  "records": {
+    "CVE-2017-16137": {
+      "id": "CVE-2017-16137",
+      "aliases": [
+        "GHSA-gxpj-cx7g-858c"
+      ],
+      "summary": null,
+      "fixed": {
+        "npm:debug": [
+          "2.6.9",
+          "3.1.0",
+          "3.2.7",
+          "4.3.1"
+        ]
+      },
+      "source": "https://api.osv.dev/v1/vulns/CVE-2017-16137"
+    },
+    "CVE-2020-14343": {
+      "id": "CVE-2020-14343",
+      "aliases": [
+        "GHSA-8q59-q68h-6hv4",
+        "PYSEC-2021-142"
+      ],
+      "summary": null,
+      "fixed": {
+        "PyPI:pyyaml": [
+          "5.4"
+        ]
+      },
+      "source": "https://api.osv.dev/v1/vulns/CVE-2020-14343"
+    },
+    "CVE-2021-23337": {
+      "id": "CVE-2021-23337",
+      "aliases": [
+        "GHSA-35jh-r3h4-6jhm"
+      ],
+      "summary": null,
+      "fixed": {
+        "npm:lodash": [
+          "4.17.21"
+        ],
+        "npm:lodash-es": [
+          "4.17.21"
+        ],
+        "npm:lodash.template": [],
+        "npm:lodash-template": [],
+        "RubyGems:lodash-rails": [
+          "4.17.21"
+        ]
+      },
+      "source": "https://api.osv.dev/v1/vulns/CVE-2021-23337"
+    },
+    "CVE-2021-44906": {
+      "id": "CVE-2021-44906",
+      "aliases": [
+        "GHSA-xvch-5gv4-984h"
+      ],
+      "summary": null,
+      "fixed": {
+        "npm:minimist": [
+          "1.2.6",
+          "0.2.4"
+        ]
+      },
+      "source": "https://api.osv.dev/v1/vulns/CVE-2021-44906"
+    },
+    "CVE-2022-0235": {
+      "id": "CVE-2022-0235",
+      "aliases": [
+        "GHSA-r683-j2x4-v87g"
+      ],
+      "summary": "Exposure of Sensitive Information to an Unauthorized Actor in node-fetch/node-fetch",
+      "fixed": {
+        "npm:node-fetch": [
+          "3.1.1",
+          "2.6.7"
+        ]
+      },
+      "source": "https://api.osv.dev/v1/vulns/CVE-2022-0235"
+    },
+    "CVE-2022-42889": {
+      "id": "CVE-2022-42889",
+      "aliases": [
+        "GHSA-599f-7c49-w659"
+      ],
+      "summary": "Apache Commons Text prior to 1.10.0 allows RCE when applied to untrusted input due to insecure interpolation defaults",
+      "fixed": {
+        "Maven:org.apache.commons:commons-text": [
+          "1.10.0"
+        ],
+        "Maven:com.guicedee.services:commons-text": []
+      },
+      "source": "https://api.osv.dev/v1/vulns/CVE-2022-42889"
+    },
+    "CVE-2023-29401": {
+      "id": "CVE-2023-29401",
+      "aliases": [
+        "GHSA-2c4m-59x9-fr2g",
+        "GO-2023-1737"
+      ],
+      "summary": "Improper handling of filenames in Content-Disposition HTTP header in github.com/gin-gonic/gin",
+      "fixed": {
+        "Go:github.com/gin-gonic/gin": [
+          "1.9.1"
+        ]
+      },
+      "source": "https://api.osv.dev/v1/vulns/CVE-2023-29401"
+    }
+  }
+}

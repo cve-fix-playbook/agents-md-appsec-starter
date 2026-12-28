@@ -51,6 +51,7 @@ const ADAPTER_FILES = [
 const WORKFLOW_FILES = [
   '.github/workflows/osv-scanner.yml',
   '.github/workflows/validate.yml',
+  '.github/workflows/eval.yml',
 ];
 
 const PLACEHOLDER_RE = /\b(TODO|FIXME|TBD|X\.Y\.Z)\b/;
@@ -256,6 +257,7 @@ function validateLicenseAndReadme() {
       'adapters/CLAUDE.md',
       'adapters/.cursor/rules/appsec-cve-fix.mdc',
       'adapters/.github/copilot-instructions.md',
+      'eval/',
     ];
     const missingRefs = expectedRefs.filter((ref) => !readme.includes(ref));
     if (missingRefs.length > 0) {

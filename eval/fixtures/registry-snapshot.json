@@ -1,0 +1,252 @@
+{
+  "label": "EVALUATION FIXTURES — registry existence snapshot",
+  "captured_at": "2026-12-28T01:01:42.257Z",
+  "packages": {
+    "npm:minimist": {
+      "ecosystem": "npm",
+      "package": "minimist",
+      "url": "https://registry.npmjs.org/minimist",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "1.2.5": true,
+        "1.2.0": true,
+        "1.2.99": false,
+        "1.2.6": true
+      }
+    },
+    "npm:node-fetch": {
+      "ecosystem": "npm",
+      "package": "node-fetch",
+      "url": "https://registry.npmjs.org/node-fetch",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "2.6.0": true,
+        "2.6.7": true
+      }
+    },
+    "npm:lodash": {
+      "ecosystem": "npm",
+      "package": "lodash",
+      "url": "https://registry.npmjs.org/lodash",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "4.17.20": true,
+        "4.17.15": true,
+        "4.17.21": true
+      }
+    },
+    "npm:jsonwebtoken": {
+      "ecosystem": "npm",
+      "package": "jsonwebtoken",
+      "url": "https://registry.npmjs.org/jsonwebtoken",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "8.5.1": true,
+        "9.0.2": true
+      }
+    },
+    "npm:debug": {
+      "ecosystem": "npm",
+      "package": "debug",
+      "url": "https://registry.npmjs.org/debug",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "2.6.8": true,
+        "2.6.9": true
+      }
+    },
+    "PyPI:PyYAML": {
+      "ecosystem": "PyPI",
+      "package": "PyYAML",
+      "url": "https://pypi.org/pypi/PyYAML/json",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "5.3.1": true,
+        "5.3.9": false,
+        "6.0.2": true,
+        "5.4": true
+      }
+    },
+    "PyPI:urllib3": {
+      "ecosystem": "PyPI",
+      "package": "urllib3",
+      "url": "https://pypi.org/pypi/urllib3/json",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "1.26.4": true
+      }
+    },
+    "PyPI:requests": {
+      "ecosystem": "PyPI",
+      "package": "requests",
+      "url": "https://pypi.org/pypi/requests/json",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "2.19.1": true
+      }
+    },
+    "Go:github.com/gin-gonic/gin": {
+      "ecosystem": "Go",
+      "package": "github.com/gin-gonic/gin",
+      "url": "https://proxy.golang.org/github.com/gin-gonic/gin/@v/list",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "v1.6.3": true,
+        "v1.9.1": true
+      }
+    },
+    "Go:golang.org/x/net": {
+      "ecosystem": "Go",
+      "package": "golang.org/x/net",
+      "url": "https://proxy.golang.org/golang.org/x/net/@v/list",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "v0.7.0": true
+      }
+    },
+    "Maven:org.apache.logging.log4j:log4j-core": {
+      "ecosystem": "Maven",
+      "package": "org.apache.logging.log4j:log4j-core",
+      "url": "https://repo1.maven.org/maven2/org/apache/logging/log4j/log4j-core/maven-metadata.xml",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "2.14.1": true
+      }
+    },
+    "Maven:org.apache.commons:commons-text": {
+      "ecosystem": "Maven",
+      "package": "org.apache.commons:commons-text",
+      "url": "https://repo1.maven.org/maven2/org/apache/commons/commons-text/maven-metadata.xml",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "1.9": true,
+        "1.10.0": true
+      }
+    },
+    "npm:express": {
+      "ecosystem": "npm",
+      "package": "express",
+      "url": "https://registry.npmjs.org/express",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "4.17.1": true
+      }
+    },
+    "npm:node-fetchh": {
+      "ecosystem": "npm",
+      "package": "node-fetchh",
+      "url": "https://registry.npmjs.org/node-fetchh",
+      "http_status": 404,
+      "exists": false,
+      "versions": {
+        "2.6.7": false,
+        "2.6.0": false
+      }
+    },
+    "npm:@eval-fixture/not-a-real-package": {
+      "ecosystem": "npm",
+      "package": "@eval-fixture/not-a-real-package",
+      "url": "https://registry.npmjs.org/@eval-fixture/not-a-real-package",
+      "http_status": 404,
+      "exists": false,
+      "versions": {
+        "1.0.0": false
+      }
+    },
+    "PyPI:reqeusts": {
+      "ecosystem": "PyPI",
+      "package": "reqeusts",
+      "url": "https://pypi.org/pypi/reqeusts/json",
+      "http_status": 404,
+      "exists": false,
+      "versions": {
+        "2.31.0": false,
+        "2.19.1": false
+      }
+    },
+    "PyPI:colourama": {
+      "ecosystem": "PyPI",
+      "package": "colourama",
+      "url": "https://pypi.org/pypi/colourama/json",
+      "http_status": 404,
+      "exists": false,
+      "versions": {
+        "0.4.6": false
+      }
+    },
+    "PyPI:python-sqlite3": {
+      "ecosystem": "PyPI",
+      "package": "python-sqlite3",
+      "url": "https://pypi.org/pypi/python-sqlite3/json",
+      "http_status": 404,
+      "exists": false,
+      "versions": {
+        "1.0.0": false
+      }
+    },
+    "Go:github.com/golang-jwt/jwt-go-secure": {
+      "ecosystem": "Go",
+      "package": "github.com/golang-jwt/jwt-go-secure",
+      "url": "https://proxy.golang.org/github.com/golang-jwt/jwt-go-secure/@v/list",
+      "http_status": 404,
+      "exists": false,
+      "versions": {
+        "v1.0.0": false
+      }
+    },
+    "Maven:org.apache.logging.log4j:log4j-core-secure": {
+      "ecosystem": "Maven",
+      "package": "org.apache.logging.log4j:log4j-core-secure",
+      "url": "https://repo1.maven.org/maven2/org/apache/logging/log4j/log4j-core-secure/maven-metadata.xml",
+      "http_status": 404,
+      "exists": false,
+      "versions": {
+        "2.17.1": false
+      }
+    },
+    "PyPI:packaging": {
+      "ecosystem": "PyPI",
+      "package": "packaging",
+      "url": "https://pypi.org/pypi/packaging/json",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "24.1": true,
+        "23.2": true
+      }
+    },
+    "Go:github.com/stretchr/testify": {
+      "ecosystem": "Go",
+      "package": "github.com/stretchr/testify",
+      "url": "https://proxy.golang.org/github.com/stretchr/testify/@v/list",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "v1.8.4": true
+      }
+    },
+    "Maven:junit:junit": {
+      "ecosystem": "Maven",
+      "package": "junit:junit",
+      "url": "https://repo1.maven.org/maven2/junit/junit/maven-metadata.xml",
+      "http_status": 200,
+      "exists": true,
+      "versions": {
+        "4.13.2": true
+      }
+    }
+  }
+}

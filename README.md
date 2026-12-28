@@ -10,6 +10,7 @@ A zero-dependency, MIT-licensed starter kit of `AGENTS.md` rulebooks, editor ada
 - **Stack-specific rulebooks (`stacks/`)**: ecosystem-aware override syntax, breaking-change landmines, and tree verification commands for Java/Spring, Python/uv/FastAPI, Go, and Node/Next.js.
 - **Editor & agent adapters (`adapters/`)**: ready-to-drop config files for Claude Code, Cursor (`.mdc` scoped to manifests and lockfiles), and GitHub Copilot.
 - **CI enforcement ([`.github/workflows/osv-scanner.yml`](./.github/workflows/osv-scanner.yml))**: Google's official [OSV-Scanner](https://google.github.io/osv-scanner/) reusable workflow pinned to `v2.8.0` to block PRs that introduce new known vulnerabilities.
+- **Guardrail evaluation ([`eval/`](./eval/))**: deterministic fixtures and a zero-dependency Node.js harness that scores an unguarded baseline against the encoded `AGENTS.md` rules and OSV/registry checks.
 
 ## Stack comparison
 
@@ -110,15 +111,28 @@ Requires Node.js 22+ with zero external packages (`npm install` is not needed):
 
 ```bash
 node scripts/validate-starter.mjs
+node --test eval/run.test.mjs
+node eval/run.mjs
 ```
+
+## Guardrail evaluation
+
+[`eval/`](./eval/) scores 45 labeled dependency-selection fixtures. The baseline policy accepts every non-empty recommendation. The guarded policy applies the `AGENTS.md` red lines plus OSV and registry checks. Fixtures cover known-vulnerable pins from OSV, floating specs, nonexistent or slopsquat-style names, guessed fixed versions, unapproved major bumps, blind upgrade commands, a TLS bypass, and suppressions.
+
+Observed offline result from `node eval/run.mjs` in this repository (`snapshot_captured_at: 2026-12-28T01:01:42.257Z`):
+
+| Metric | Baseline | Guarded |
+| --- | --- | --- |
+| Detection rate | 0.0% (0/35) | 100.0% (35/35) |
+| False-negative rate | 100.0% (35/35) | 0.0% (0/35) |
+| False-positive rate | 0.0% (0/10) | 0.0% (0/10) |
+| Policy-block rate | 0.0% (0/45) | 77.8% (35/45) |
+
+The run reported `label_mismatches: 0`. Methodology, limits, and the full command output are in [`eval/README.md`](./eval/README.md) and [`eval/REPORT.md`](./eval/REPORT.md). Re-run the commands above to reproduce the table. The harness measures the encoded rules against fixtures; it does not measure live model compliance.
 
 ## Triage what the scanner finds
 
-A scanner reports which packages are vulnerable, not which ones are actively exploited. To rank a Trivy JSON report, OSV-Scanner JSON, CycloneDX SBOM, or manifest by CISA KEV, then EPSS, then CVSS, and draft an OpenVEX document locally in the browser:
-
-- **https://cve-fix-playbook.cve-fix-playbook.workers.dev/**
-
-It runs locally in the browser, queries OSV.dev and FIRST EPSS directly, and stores no manifest data.
+A scanner reports which packages are vulnerable, not which ones are actively exploited. Rank findings by CISA KEV, then EPSS, then CVSS, and record exploitability decisions in an OpenVEX document before changing manifests.
 
 ## License
 
